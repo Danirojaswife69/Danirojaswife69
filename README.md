@@ -14,7 +14,8 @@ My Ao3: https://archiveofourown.org/users/DaniRojasWife69
 
 My Character Hub: https://characterhub.com/profile/DaniRojasWife69
 
-My fursona Cheri’s character hub profile!: 
+My fursona Cheri’s character hub profile!: https://characterhub.com/character/cheri-fursona
+(you should totally send fanart to her profile 👀)
 
 ATABOOK: https://oathys.atabook.org/
 
@@ -23,6 +24,7 @@ and im on pony town (safe server) a lot i always have two exclamation points in 
 MY F/OS: FEMALE Dani Rojas and Clara García from far cry 6 (NONSHARING)
 Vi and Caitlyn from arcane (selective sharing. DNIUID)
 Claire redfield from re (sharing! doubles can interact!)
+Lucia caminos (selective sharing DNIUD)
 
 GO FOLLOW THIS AWESOME PERSON TRUST https://characterhub.com/profile/SirBaloroth
 
