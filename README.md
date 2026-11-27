@@ -14,6 +14,8 @@ My Ao3: https://archiveofourown.org/users/DaniRojasWife69
 
 My Character Hub: https://characterhub.com/profile/DaniRojasWife69
 
+My yumeoc Valerie’s profile :https://characterhub.com/character/valerie-meadows
+
 My fursona Cheri’s character hub profile!: https://characterhub.com/character/cheri-fursona
 (you should totally send fanart to her profile 👀)
 
@@ -48,5 +50,7 @@ i do have AUDHD and can sometime possible come off as rude or not fully understa
 
 photo of Dani Rojas from Far Cry 6 and my oc Valerie Meadows below made by Aokaforever on TikTok  
 <img width="1738" height="1689" alt="image" src="https://github.com/user-attachments/assets/523a6435-5e5f-4773-bbc2-f28201dbc8a3" />
+
+
 
 
