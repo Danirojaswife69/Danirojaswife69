@@ -26,7 +26,7 @@ and im on pony town (safe server) a lot i always have two exclamation points in 
 MY F/OS: FEMALE Dani Rojas and Clara García from far cry 6 (NONSHARING)
 Vi and Caitlyn from arcane (selective sharing. DNIUID)
 Claire redfield from re (sharing! doubles can interact!)
-Lucia caminos (selective sharing DNIUD)
+Lucia Caminos from GTA 6 (selective sharing DNIUD)
 
 GO FOLLOW THIS AWESOME PERSON TRUST https://characterhub.com/profile/SirBaloroth
 
@@ -46,11 +46,12 @@ Music I love: Amigo the devil, The bridge city sinners, Harley Poe, Chevelle, Sy
 
 I OWN TONS OF ANIMALS!! I have goats, cats, dogs, ducks, chickens, and blue death feigning beetles!!!
 
-i do have AUDHD and can sometime possible come off as rude or not fully understand something as so apologies in advance if i ever do that if so please tell me ^^
+I do have AUDHD and can sometime possible come off as rude or not fully understand something as so apologies in advance if i ever do that if so please tell me ^^
 
-photo of Dani Rojas from Far Cry 6 and my oc Valerie Meadows below made by Aokaforever on TikTok  
+Photo of Dani Rojas from Far Cry 6 and my oc Valerie Meadows below made by Aokaforever on TikTok  
 <img width="1738" height="1689" alt="image" src="https://github.com/user-attachments/assets/523a6435-5e5f-4773-bbc2-f28201dbc8a3" />
-
+My fursona Cheri!!! 
+<img width="632" height="847" alt="image" src="https://github.com/user-attachments/assets/50295494-963b-44c8-b4c8-dfcc8ba71dcd" />
 
 
 
