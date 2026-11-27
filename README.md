@@ -14,6 +14,8 @@ My Ao3: https://archiveofourown.org/users/DaniRojasWife69
 
 My Character Hub: https://characterhub.com/profile/DaniRojasWife69
 
+My fursona Cheri’s character hub profile!: 
+
 ATABOOK: https://oathys.atabook.org/
 
 and im on pony town (safe server) a lot i always have two exclamation points in my names and one of my accounts linked on my pony!! and im always open to chat on there!! just come up to up to me im pretty much always free to chat!!
