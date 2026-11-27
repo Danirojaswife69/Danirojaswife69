@@ -1,4 +1,6 @@
-You can call me by OathStar, Oath, Oathy (preferably), DANIROJASWIFE69, or any nickname you come up with ✂️✂️✂️
+You can call me by Oath, Oathy (preferably), DANIROJASWIFE69, Cheri, Val, or even any nickname you come up with ✂️✂️✂️
+
+those names all come from my ocs as i have tons of them!!
 
 THE BIGGEST FEMALE DANI ROJAS FROM FAR CRY 6 FAN #NEEDTHAT
 
