@@ -38,7 +38,7 @@ Sexuality: LESBIAN
 
 Gender: DEMIGIRL
 
-age: 17 ill be turning 18 on dec 11th
+age: 18
 
 Stuff I luv: FARCRY (mainly 6), Resident Evil, Umamusume, Arcane, Warrior cats, Red dead Redemption, Hamilton, ATLA, The Crow (Rip Brandon Lee), Starwars, Art, My ocs and tons of other things
 
