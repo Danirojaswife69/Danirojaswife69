@@ -10,7 +10,9 @@ Oc x canon strawpage: https://theloserlesbians.straw.page/
 
 Yumeship TikTok: https://www.tiktok.com/@danirojaswife69?_r=1&_t=ZT-9AfdmUT99yQ
 
-My Ao3: https://archiveofourown.org/users/DaniRojasWife69
+My Ao3: https://archiveofourown.org/users/DaniRojasWife69 (WARNING: I DO OCCASIONALLY POST NSFW WORKS)
+
+My Tumblr: https://www.tumblr.com/danirojaswife69?source=share
 
 My Character Hub: https://characterhub.com/profile/DaniRojasWife69
 
