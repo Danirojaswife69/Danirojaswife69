@@ -2,6 +2,14 @@ You can call me by Oath, Oathy (preferably), DANIROJASWIFE69, Cheri, Val, or eve
 
 those names all come from my ocs as i have tons of them!!
 
+Pronouns: She/They
+
+Sexuality: LESBIAN
+
+Gender: DEMIGIRL
+
+age: 18
+
 THE BIGGEST FEMALE DANI ROJAS FROM FAR CRY 6 FAN #NEEDTHAT
 
 MY SOCIALS
@@ -33,14 +41,6 @@ Lucia Caminos from GTA 6 (selective sharing. DNIUD)
 GO FOLLOW THIS AWESOME PERSON TRUST https://characterhub.com/profile/SirBaloroth
 
 I’m a super gay kisser of girls and may have a bit of an obsession over Dani thehehe
-
-Pronouns: She/They
-
-Sexuality: LESBIAN
-
-Gender: DEMIGIRL
-
-age: 18
 
 Stuff I luv: FARCRY (mainly 6), Resident Evil, Umamusume, Arcane, Warrior cats, Red dead Redemption, Hamilton, ATLA, The Crow (Rip Brandon Lee), Starwars, Art, My ocs and tons of other things
 
