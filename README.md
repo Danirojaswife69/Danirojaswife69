@@ -28,7 +28,7 @@ and im on pony town (safe server) a lot i always have two exclamation points in 
 MY F/OS: FEMALE Dani Rojas and Clara García from far cry 6 (NONSHARING)
 Vi and Caitlyn from arcane (selective sharing. DNIUID)
 Claire redfield from re (sharing! doubles can interact!)
-Lucia Caminos from GTA 6 (selective sharing DNIUD)
+Lucia Caminos from GTA 6 (selective sharing. DNIUD)
 
 GO FOLLOW THIS AWESOME PERSON TRUST https://characterhub.com/profile/SirBaloroth
 
