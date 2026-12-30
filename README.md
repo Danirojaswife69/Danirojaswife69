@@ -2,6 +2,8 @@ You can call me by Oath, Oathy (preferably), DANIROJASWIFE69, Cheri, Val, or eve
 
 those names all come from my ocs as i have tons of them!!
 
+i’m on pony town (safe server and occasionally the 18+) a lot i always have two exclamation points in my names and one of my accounts linked on my pony!! and im always open to chat on there!! just come up to up to me I’m pretty much always free to chat!! i really don’t have too much of a DNI other than if you put boobs on your pony I WILL judge you for that you are weird as hell do NOT come up to me if you are one of those weirdos.
+
 Pronouns: She/They
 
 Sexuality: LESBIAN
@@ -31,8 +33,7 @@ My fursona Cheri’s character hub profile!: https://characterhub.com/character/
 
 ATABOOK: https://oathys.atabook.org/
 
-and im on pony town (safe server) a lot i always have two exclamation points in my names and one of my accounts linked on my pony!! and im always open to chat on there!! just come up to up to me im pretty much always free to chat!!
-
+I’M A BIG TIME YUMESHIPPER!!
 MY F/OS: FEMALE Dani Rojas and Clara García from far cry 6 (NONSHARING)
 Vi and Caitlyn from arcane (selective sharing. DNIUID)
 Claire redfield from re (sharing! doubles can interact!)
